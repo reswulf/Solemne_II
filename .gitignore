@@ -1,0 +1,29 @@
+# Entornos virtuales
+.venv-1/
+.venv-*/
+venv/
+env/
+
+# IDE / SO
+.vscode/
+.idea/
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.ipynb_checkpoints/
+.mypy_cache/
+.pytest_cache/
+
+# Variables de entorno
+.env
+.env.local
+.env.*.local
+
+# Salidas
+dist/
+build/
